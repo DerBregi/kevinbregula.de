@@ -21,8 +21,11 @@ Suche in **allen Dateien** und ersetze:
 | Text „Hier ist Platz für deinen Werdegang …“ | deinen Werdegang |
 | Adresse in `impressum.html` | deine ladungsfähige Anschrift |
 
-Portraitfoto: Lege z. B. `bilder/portrait.jpg` an und ersetze in `index.html` das `<span>MM</span>`
-im Block `about-portrait` durch `<img src="bilder/portrait.jpg" alt="Portrait von …">`.
+Portraitfoto: Lege z. B. `bilder/portrait.jpg` an (Hochformat, ca. 4:5) und ersetze in `index.html`
+den Block `<div class="hero-portrait hero-placeholder">…</div>` durch
+`<img class="hero-portrait" src="bilder/portrait.jpg" alt="Portrait von …">`. Das Foto wird automatisch schwarz-weiß dargestellt.
+
+Social-Media-Links: Im Footer von `index.html` (Liste `social`) weitere Einträge nach dem Muster des E-Mail-Icons ergänzen.
 
 ## 2. Kontaktformular mit Formspree einrichten
 

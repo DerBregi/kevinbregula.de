@@ -8,18 +8,20 @@
 
   function setupMobileNav() {
     const toggle = document.querySelector(".nav-toggle");
-    const links = document.getElementById("nav-links");
+    const links = document.getElementById("site-nav");
     if (!toggle || !links) return;
 
     toggle.addEventListener("click", function () {
       const open = links.classList.toggle("open");
       toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
     });
 
     links.addEventListener("click", function (event) {
       if (event.target.tagName !== "A") return;
       links.classList.remove("open");
       toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Menü öffnen");
     });
   }
 

@@ -3,160 +3,159 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Max Mustermann – Moderator für Events, Medien & Bühne</title>
-  <meta name="description" content="Max Mustermann – professioneller Moderator für Events & Galas, Radio, TV & Podcast sowie Sport & Bühne. Jetzt unverbindlich anfragen.">
+  <title>Max Mustermann – Moderator</title>
+  <meta name="description" content="Max Mustermann – Moderator für Events & Galas, Radio, TV & Podcast sowie Sport & Bühne. Booking und Kontakt.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav container" aria-label="Hauptnavigation">
-      <a href="#top" class="logo">Max Mustermann</a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menü öffnen">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="Max Mustermann – zur Startseite">
+        <span class="logo-name"><span>Max</span><span>Mustermann</span></span>
+        <svg class="logo-mic" viewBox="0 0 64 40" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+            <line x1="14" y1="34" x2="40" y2="12" />
+            <line x1="50" y1="34" x2="24" y2="12" />
+          </g>
+          <circle cx="44" cy="9" r="7" fill="currentColor" />
+          <circle cx="20" cy="9" r="7" fill="currentColor" />
+        </svg>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">
         <span></span><span></span><span></span>
       </button>
-      <ul class="nav-links" id="nav-links">
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#top">Startseite</a></li>
         <li><a href="#ueber-mich">Über mich</a></li>
         <li><a href="#leistungen">Leistungen</a></li>
-        <li><a href="#arbeitsweise">Arbeitsweise</a></li>
-        <li><a href="#kontakt" class="btn btn-small">Anfragen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-spotlight" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <p class="eyebrow">Moderator</p>
+      <!-- Ersetze den Platzhalter durch dein Foto, z. B.:
+           <img src="bilder/portrait.jpg" alt="Portrait von Max Mustermann">
+           Das Bild wird automatisch schwarz-weiß dargestellt. -->
+      <div class="hero-portrait hero-placeholder" aria-hidden="true">
+        <svg viewBox="0 0 200 220">
+          <circle cx="100" cy="78" r="44" />
+          <path d="M18 220c4-58 40-86 82-86s78 28 82 86z" />
+        </svg>
+      </div>
+      <div class="hero-caption">
         <h1>Max Mustermann</h1>
-        <p class="hero-lead">Souverän auf der Bühne, präsent am Mikrofon, nah am Publikum – für Events, Medien und große Momente.</p>
-        <div class="hero-actions">
-          <a href="#kontakt" class="btn">Termin anfragen</a>
-          <a href="#leistungen" class="btn btn-ghost">Leistungen ansehen</a>
-        </div>
+        <p>Moderator · Events · Medien · Bühne</p>
       </div>
     </section>
 
     <section id="ueber-mich" class="section">
-      <div class="container about">
-        <div class="about-portrait" aria-hidden="true">
-          <!-- Ersetze diesen Platzhalter durch: <img src="bilder/portrait.jpg" alt="Portrait von Max Mustermann"> -->
-          <span>MM</span>
-        </div>
-        <div>
-          <p class="eyebrow">Über mich</p>
-          <h2>Die Stimme, die Ihr Event trägt</h2>
-          <p>Ob Gala mit 1.000 Gästen, Live-Sendung oder ausverkaufte Arena: Ich sorge dafür, dass Ihr Programm einen roten Faden hat, das Publikum mitgeht und Ihre Botschaft ankommt.</p>
-          <p>Hier ist Platz für deinen Werdegang – z. B. Ausbildung, Stationen bei Sendern, bekannte Formate oder Veranstaltungen, die du moderiert hast.</p>
-        </div>
+      <div class="container narrow center">
+        <h2>Über mich</h2>
+        <p class="lead">Ob Gala, Live-Sendung oder volle Arena: Ich gebe Ihrem Programm einen roten Faden, hole das Publikum ab und sorge dafür, dass Ihre Botschaft ankommt.</p>
+        <p>Hier ist Platz für deinen Werdegang – Ausbildung, Stationen bei Sendern, bekannte Formate oder Veranstaltungen, die du moderiert hast.</p>
       </div>
     </section>
 
-    <section id="leistungen" class="section section-alt">
+    <section id="leistungen" class="section section-dark">
       <div class="container">
-        <p class="eyebrow center">Leistungen</p>
-        <h2 class="center">Wo ich moderiere</h2>
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">✦</div>
+        <h2 class="center">Leistungen</h2>
+        <div class="services">
+          <article>
             <h3>Events &amp; Galas</h3>
-            <p>Firmenevents, Preisverleihungen, Konferenzen und Jubiläen – stilsicher, charmant und immer im Zeitplan.</p>
+            <p>Firmenevents, Preisverleihungen, Konferenzen und Jubiläen – stilsicher und immer im Zeitplan.</p>
           </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">◉</div>
+          <article>
             <h3>Radio, TV &amp; Podcast</h3>
-            <p>Live und aufgezeichnet: klare Sprache, spontane Interviews und ein Gespür für Timing vor Mikrofon und Kamera.</p>
+            <p>Live und aufgezeichnet: klare Sprache, spontane Interviews, gutes Timing vor Mikrofon und Kamera.</p>
           </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">▲</div>
+          <article>
             <h3>Sport &amp; Bühne</h3>
-            <p>Sportevents, Festivals und Shows – mit Energie, die das Publikum mitreißt, und Ruhe, wenn es darauf ankommt.</p>
+            <p>Sportevents, Festivals und Shows – mit Energie, die das Publikum mitreißt.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="arbeitsweise" class="section">
-      <div class="container">
-        <p class="eyebrow center">Arbeitsweise</p>
-        <h2 class="center">So läuft die Zusammenarbeit</h2>
-        <ol class="steps">
-          <li>
-            <h3>Kennenlernen</h3>
-            <p>Wir sprechen über Anlass, Publikum, Ablauf und Ihre Ziele.</p>
-          </li>
-          <li>
-            <h3>Vorbereitung</h3>
-            <p>Ich recherchiere, stimme Moderationstexte ab und plane den Ablauf mit Ihrem Team.</p>
-          </li>
-          <li>
-            <h3>Der große Moment</h3>
-            <p>Ich führe souverän durchs Programm – und reagiere flexibel, wenn es anders kommt.</p>
-          </li>
-        </ol>
+    <section id="kontakt" class="contact">
+      <div class="contact-title">
+        <h2>Kontakt</h2>
       </div>
-    </section>
+      <div class="contact-body">
+        <div class="container contact-grid">
+          <div class="booking">
+            <h3>Booking &amp; Anfragen</h3>
+            <p>Sie planen ein Event, eine Sendung oder eine Show? Schreiben Sie mir – ich melde mich in der Regel innerhalb von 48 Stunden.</p>
+            <p class="booking-mail">
+              E-Mail:<br>
+              <a href="mailto:kontakt@deine-domain.de">kontakt@deine-domain.de</a>
+            </p>
+          </div>
 
-    <section id="kontakt" class="section section-alt">
-      <div class="container contact">
-        <div class="contact-info">
-          <p class="eyebrow">Kontakt</p>
-          <h2>Lassen Sie uns über Ihr Event sprechen</h2>
-          <p>Schreiben Sie mir direkt eine E-Mail oder nutzen Sie das Formular. Ich melde mich in der Regel innerhalb von 48 Stunden.</p>
-          <p class="contact-mail">
-            <span class="label">E-Mail</span>
-            <a href="mailto:kontakt@deine-domain.de">kontakt@deine-domain.de</a>
-          </p>
+          <!-- Ersetze DEINE_FORM_ID durch die ID aus deinem Formspree-Konto (siehe README.md) -->
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/DEINE_FORM_ID" method="POST">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name *</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">E-Mail *</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="anlass">Anlass</label>
+                <select id="anlass" name="anlass">
+                  <option value="">Bitte wählen</option>
+                  <option>Event / Gala</option>
+                  <option>Radio / TV / Podcast</option>
+                  <option>Sport / Bühne</option>
+                  <option>Sonstiges</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="datum">Datum</label>
+                <input id="datum" name="datum" type="date">
+              </div>
+            </div>
+            <div class="field">
+              <label for="nachricht">Nachricht *</label>
+              <textarea id="nachricht" name="nachricht" rows="5" required></textarea>
+            </div>
+            <!-- Honeypot gegen Spam-Bots: für Menschen unsichtbar, Formspree verwirft ausgefüllte Einsendungen -->
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field checkbox">
+              <input id="datenschutz" name="datenschutz" type="checkbox" required>
+              <label for="datenschutz">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Details in der <a href="impressum.html#datenschutz">Datenschutzerklärung</a>. *</label>
+            </div>
+            <button type="submit" class="btn">Nachricht senden</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
         </div>
-
-        <!-- Ersetze DEINE_FORM_ID durch die ID aus deinem Formspree-Konto (siehe README.md) -->
-        <form class="contact-form" id="contact-form" action="https://formspree.io/f/DEINE_FORM_ID" method="POST">
-          <div class="field">
-            <label for="name">Name *</label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="email">E-Mail *</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="anlass">Anlass</label>
-              <select id="anlass" name="anlass">
-                <option value="">Bitte wählen</option>
-                <option>Event / Gala</option>
-                <option>Radio / TV / Podcast</option>
-                <option>Sport / Bühne</option>
-                <option>Sonstiges</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="datum">Datum</label>
-              <input id="datum" name="datum" type="date">
-            </div>
-          </div>
-          <div class="field">
-            <label for="nachricht">Nachricht *</label>
-            <textarea id="nachricht" name="nachricht" rows="5" required></textarea>
-          </div>
-          <!-- Honeypot gegen Spam-Bots: für Menschen unsichtbar, Formspree verwirft ausgefüllte Einsendungen -->
-          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="field checkbox">
-            <input id="datenschutz" name="datenschutz" type="checkbox" required>
-            <label for="datenschutz">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Details in der <a href="impressum.html#datenschutz">Datenschutzerklärung</a>. *</label>
-          </div>
-          <button type="submit" class="btn">Nachricht senden</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Max Mustermann</p>
-      <p><a href="impressum.html">Impressum &amp; Datenschutz</a></p>
-    </div>
+    <a href="#top" class="logo logo-small" aria-label="Nach oben">
+      <span class="logo-name"><span>Max</span><span>Mustermann</span></span>
+    </a>
+    <p>© <span id="year">2026</span> Max Mustermann. Alle Rechte vorbehalten.</p>
+    <p><a href="impressum.html">Impressum</a> | <a href="impressum.html#datenschutz">Datenschutzerklärung</a></p>
+    <ul class="social">
+      <!-- Weitere Profile ergänzen, z. B. Instagram: <li><a href="https://instagram.com/DEINNAME" aria-label="Instagram">…</a></li> -->
+      <li>
+        <a href="mailto:kontakt@deine-domain.de" aria-label="E-Mail schreiben">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </a>
+      </li>
+    </ul>
   </footer>
 
   <script src="script.js"></script>
