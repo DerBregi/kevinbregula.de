@@ -1,0 +1,47 @@
+name: Deploy auf GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  # Ermöglicht manuelles Auslösen im Tab "Actions"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Nur ein Deployment gleichzeitig; ein laufendes wird nicht abgebrochen,
+# damit die Live-Seite nie halb aktualisiert ist.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Code auschecken
+        uses: actions/checkout@v7
+
+      # Nur die Website-Dateien veröffentlichen, nicht README.md oder .github/
+      - name: Website-Dateien zusammenstellen
+        run: |
+          mkdir _site
+          cp *.html *.css *.js _site/
+          if [ -d bilder ]; then cp -r bilder _site/; fi
+
+      - name: Pages konfigurieren
+        uses: actions/configure-pages@v6
+
+      - name: Artefakt hochladen
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Auf GitHub Pages deployen
+        id: deployment
+        uses: actions/deploy-pages@v5

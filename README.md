@@ -61,6 +61,16 @@ git push -u origin main
 
 Danach Schritt 4 (Settings → Pages) wie oben.
 
+## Automatisches Deployment
+
+`.github/workflows/deploy.yml` veröffentlicht die Seite bei jedem Push auf `main` automatisch
+(nur `*.html`, `*.css`, `*.js` und den Ordner `bilder/`). Voraussetzung: **Settings → Pages →
+Build and deployment → Source: GitHub Actions**. Den Fortschritt siehst du im Tab **Actions**;
+dort lässt sich ein Deployment auch manuell über **Run workflow** starten.
+
+Nach Änderungen an `style.css` oder `script.js` die Versionsnummer in den Links
+(`style.css?v=…`, `script.js?v=…`) in beiden HTML-Dateien erhöhen, damit Browser nicht die alte Datei aus dem Cache nehmen.
+
 ## Eigene Domain (optional)
 
 Unter **Settings → Pages → Custom domain** eine eigene Domain eintragen und beim Domain-Anbieter
